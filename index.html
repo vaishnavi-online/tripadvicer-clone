@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripAdvisor-clone</title>
+    <!-- font style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Young+Serif&display=swap"
+        rel="stylesheet">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <div class="navbar">
+        <div class="navbar__logo">
+            <img src="images/logo-navbar.png" alt="TripAdvisor-clone">
+        </div>
+        <div class="navbar__items">
+            <p>Discover</p>
+            <p>Trips</p>
+            <p>Reviews</p>
+            <p>More</p>
+        </div>
+        <div class="navbar__icons">
+            <i class="fa-solid fa-globe"></i>
+            <p>| INR</p>
+            <button>Sign in</button>
+        </div>
+
+    </div>
+    <!-- where -->
+    <div class="where">
+
+        <h1> Where to ? </h1>
+
+
+    </div>
+
+    <!-- menubar -->
+    <div class="menubar">
+        <div class="menu__1">
+            <i class="fa-regular fa-house"></i> Search All
+        </div>
+        <div class="menu__2">
+            <i class="fa-solid fa-bed"></i> Hotels
+        </div>
+        <div class="menu__3">
+            <i class="fa-regular fa-camera"></i> Things to do
+        </div>
+        <div class="menu__4">
+            <i class="fa-solid fa-utensils"></i> Restaurants
+        </div>
+
+
+    </div>
+    <!-- search box -->
+    <div class="search">
+        <div class="search__box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Places to go, things to do, hotels...">
+            <button>Search</button>
+        </div>
+    </div>
+    <!-- container1 -->
+    <div class="container__1">
+        <div class="container__1__left">
+            <img src="images/image2.jpg" alt="travel image">
+        </div>
+        <div class="container__1__right">
+            <h2>Find things to do for everything you're into</h2>
+            <h5>Browse 400,000+ experiences and book with us</h5>
+            <button>Book now</button>
+
+        </div>
+    </div>
+    <!-- container2 -->
+
+    <div class="container2">
+        <div class="container2__title">
+            <h1>Find things to do by interest</h1>
+            <h4>Whatever you're into, we've got it</h4>
+        </div>
+    </div>
+
+    <div class="container__2">
+        <div class="card-container__1">
+            <div class="card card-outdoors">
+                <div class="card-content__1">
+                    <span class="card-title__1">Outdoors</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card-container__2">
+            <div class="card card-food">
+                <div class="card-content__2">
+                    <span class="card-title__2">Food</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card-container__3">
+            <div class="card card-culture">
+                <div class="card-content__3">
+                    <span class="card-title__3">Culture</span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="card-container__4">
+            <div class="card card-water">
+                <div class="card-content__4">
+                    <span class="card-title__4">Water</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!--container 3  -->
+
+    <div class="container3">
+        <div class="container3__title">
+            <h1>You might like these</h1>
+            <h4>More things to do in London</h4>
+        </div>
+    </div>
+
+    <div class="container3__main">
+        <div class="container3__1">
+            <div class="container3__img1">
+                <img src="images/image1.jpg" alt="Tour Title" class="card-image__1">
+
+                <button class="favorite-button__1">
+                    <img src="images/heart.png" alt="fav" class="heart-image__1">
+                </button>
+                <span class="badge likely-sell-out">Likely To Sell Out</span>
+            </div>
+
+            <div class="container3__card1">
+                <h3 class="container3__title1">Warner Bros. Studio Harry Potter Tour with Superior Transport from London
+                </h3>
+
+                <div class="rating-row__1">
+                    <span class="rating-score__1">4.3⭐⭐⭐⭐ (874)</span>
+
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="container3__2">
+            <div class="container3__img2">
+                <img src="images/image3.jpg" alt="Tour Title" class="card-image__2">
+                <button class="favorite-button__2">
+                    <img src="images/heart.png" alt="fav" class="heart-image__2">
+                </button>
+
+            </div>
+
+            <div class="container3__card2">
+                <h3 class="container3__title2">Stonehenge, Windsor Castle, and Bath from London</h3>
+
+                <div class="rating-row__2">
+                    <span class="rating-score__2">4.8⭐⭐⭐⭐⭐ (8,781)</span>
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="container3__3">
+            <div class="container3__img3">
+                <img src="images/image4.jpg" alt="Tour Title" class="card-image__3">
+                <button class="favorite-button__3">
+                    <img src="images/heart.png" alt="fav" class="heart-image__3">
+                </button>
+                <span class="badge likely-sell-out">Best Seller</span>
+            </div>
+
+            <div class="container3__card3">
+                <h3 class="container3__title3">Ghost, Ghould and Gallows Tour: Guided Tpur with Boat Ride</h3>
+
+                <div class="rating-row__3">
+                    <span class="rating-score__3">4.7⭐⭐⭐⭐ (2,276)</span>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div class="container3__4">
+            <div class="container3__img4">
+                <img src="images/image5.jpg" alt="Tour Title" class="card-image__4">
+                <button class="favorite-button__4">
+                    <img src="images/heart.png" alt="fav" class="heart-image__4">
+                </button>
+
+            </div>
+
+            <div class="container3__card4">
+                <h3 class="container3__title4">Big Bus London Hop-On Hop-Off Tour with Optional River Cruise</h3>
+
+                <div class="rating-row__4">
+                    <span class="rating-score__4">3.8⭐⭐⭐ (8,031)</span>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- container 4 -->
+
+    <div class="container4">
+        <div class="container4__title">
+            <h1>Must Do's in Amazing Places</h1>
+            <h4>Experience we think you'll love</h4>
+        </div>
+    </div>
+
+    <div class="container4__main">
+        <div class="container4__1">
+            <div class="container4__img1">
+                <img src="images/image6.jpg" alt="Tour Title" class="card-image4__1">
+
+                <button class="favorite-button4__1">
+                    <img src="images/heart.png" alt="fav" class="heart-image4__1">
+                </button>
+                <span class="badge likely-sell-out">Best Seller</span>
+            </div>
+            <button class="c41">Veridia</button>
+            <div class="container4__card1">
+                <h3 class="container4__title1"> Sunset Luxury Cruise on the Arabian Sea with Dinner & Live Music</h3>
+
+                <div class="rating-row4__1">
+                    <span class="rating-score4__1">4.9⭐⭐⭐⭐⭐ (8,174)</span>
+                    <p style="color: #002b11;"><b>from $33.5 per adult </b> </p>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="container4__2">
+            <div class="container4__img2">
+                <img src="images/image7.jpg" alt="Tour Title" class="card-image4__2">
+                <button class="favorite-button4__2">
+                    <img src="images/heart.png" alt="fav" class="heart-image4__2">
+                </button>
+                <span class="badge likely-sell-out">Best Seller</span>
+            </div>
+            <button class="c42">Solvantis</button>
+            <div class="container4__card2">
+                <h3 class="container4__title2">Premium Walking Tour of Dubrovnik Old Town with City Walls Access</h3>
+
+                <div class="rating-row4__2">
+                    <span class="rating-score4__2">4.8⭐⭐⭐⭐⭐ (671)</span>
+                    <p style="color: #002b11;"><b>from $25.8per adult </b> </p>
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="container4__3">
+            <div class="container4__img3">
+                <img src="images/image8.jpg" alt="Tour Title" class="card-image4__3">
+                <button class="favorite-button4__3">
+                    <img src="images/heart.png" alt="fav" class="heart-image4__3">
+                </button>
+            </div>
+            <button class="c43">Norvanta</button>
+            <div class="container4__card3">
+                <h3 class="container4__title3">Fast-Track Entry to the London Eye with River Thames Sightseeing Add-On
+                </h3>
+
+                <div class="rating-row4__3">
+                    <span class="rating-score4__3">3.7⭐⭐⭐ (1,346)</span>
+                    <p style="color: #002b11;"><b>from $31.4 per adult </b> </p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="container4__4">
+            <div class="container4__img4">
+                <img src="images/image9.jpg" alt="Tour Title" class="card-image4__4">
+                <button class="favorite-button4__4">
+                    <img src="images/heart.png" alt="fav" class="heart-image4__4">
+                </button>
+                <span class="badge likely-sell-out">Best Seller</span>
+            </div>
+            <button class="c44">Elmerisia</button>
+            <div class="container4__card4">
+                <h3 class="container4__title4">Full-Day Guided Exploration of Hampi’s UNESCO World Heritage Temples</h3>
+
+                <div class="rating-row4__4">
+                    <span class="rating-score4__4">3.8⭐⭐⭐⭐ (8,763)</span>
+                    <p style="color: #002b11;"><b>from $20.7 per adult </b> </p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- container 5 -->
+
+    <div class="container4">
+        <div class="container4__title">
+            <h1>Big cities, Big holiday cheer</h1>
+            <h4>Eat, Drink, Shop & be merry</h4>
+        </div>
+    </div>
+
+    <div class="container5__main">
+        <div class="container5__1">
+            <div class="container5__img1">
+                <img src="images/image10.jpg" alt="Tour Title" class="card-image5__1">
+
+                <button class="favorite-button5__1">
+                    <img src="images/heart.png" alt="fav" class="heart-image5__1">
+                </button>
+
+            </div>
+            <button class="c51">Croatia</button>
+            <div class="container5__card1">
+                <h3 class="container5__title1">Plitvice Lakes UNESCO Protected National Park </h3>
+
+                <div class="rating-row5__1">
+                    <span class="rating-score5__1">4.5⭐⭐⭐⭐ (2,144)</span>
+                    <p style="color: #002b11;"><b>from $40.5 per adult </b> </p>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="container5__2">
+            <div class="container5__img2">
+                <img src="images/image11.jpg" alt="Tour Title" class="card-image5__2">
+                <button class="favorite-button5__2">
+                    <img src="images/heart.png" alt="fav" class="heart-image5__2">
+                </button>
+
+            </div>
+            <button class="c52">Chile</button>
+            <div class="container5__card2">
+                <h3 class="container5__title2">Torres del Paine Patagonian Wilderness Reserve</h3>
+
+                <div class="rating-row5__2">
+                    <span class="rating-score5__2">3.8⭐⭐⭐ (1,671)</span>
+                    <p style="color: #002b11;"><b>from $29.6 per adult </b> </p>
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="container5__3">
+            <div class="container5__img3">
+                <img src="images/image12.jpg" alt="Tour Title" class="card-image5__3">
+                <button class="favorite-button5__3">
+                    <img src="images/heart.png" alt="fav" class="heart-image5__3">
+                </button>
+            </div>
+            <button class="c53">NZ</button>
+            <div class="container5__card3">
+                <h3 class="container5__title3">Aoraki Mount Cook Alpine Scenic National Park</h3>
+
+                <div class="rating-row5__3">
+                    <span class="rating-score5__3">4.7⭐⭐⭐⭐ (3,306)</span>
+                    <p style="color: #002b11;"><b>from $39.4 per adult </b> </p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="container5__4">
+            <div class="container5__img4">
+                <img src="images/image13.jpg" alt="Tour Title" class="card-image5__4">
+                <button class="favorite-button5__4">
+                    <img src="images/heart.png" alt="fav" class="heart-image5__4">
+                </button>
+
+            </div>
+            <button class="c54">Australia</button>
+            <div class="container5__card4">
+                <h3 class="container5__title4">Great Barrier Reef World Heritage Marine Park</h3>
+
+                <div class="rating-row5__4">
+                    <span class="rating-score5__4">4.0⭐⭐⭐⭐ (8,203)</span>
+                    <p style="color: #002b11;"><b>from $23.2 per adult </b> </p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- container 6 -->
+
+
+    <div class="container6">
+        <div class="container6__title">
+            <h1>Your next trip is waiting</h1>
+            <h4>Where Every Street has a Story to tell</h4>
+        </div>
+    </div>
+
+    <div class="container6__2">
+        <div class="card-container6__1">
+            <div class="card card-outdoors6">
+                <div class="card-content6__1">
+                    <span class="card-title6__1">Jeju,Korea</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card-container6__2">
+            <div class="card card-food6">
+                <div class="card-content6__2">
+                    <span class="card-title6__2">Busan,Korea</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card-container6__3">
+            <div class="card card-culture6">
+                <div class="card-content6__3">
+                    <span class="card-title6__3">Suwon,Korea</span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="card-container6__4">
+            <div class="card card-water6">
+                <div class="card-content6__4">
+                    <span class="card-title6__4">Incheon,Korea</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- container 7 -->
+
+
+    <div class="container7">
+        <div class="container7__title">
+            <h1>Iconic Places you need to see</h1>
+
+        </div>
+    </div>
+
+    <div class="container7__2">
+        <div class="card-container7__1">
+            <div class="card card-outdoors7">
+                <div class="card-content7__1">
+                    <span class="card-title7__1">Rome,Italy</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card-container7__2">
+            <div class="card card-food7">
+                <div class="card-content7__2">
+                    <span class="card-title7__2">Paris,France</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card-container7__3">
+            <div class="card card-culture7">
+                <div class="card-content7__3">
+                    <span class="card-title7__3">London,UK</span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="card-container7__4">
+            <div class="card card-water7">
+                <div class="card-content7__4">
+                    <span class="card-title7__4">Las Vegas,NV</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- container 8  -->
+    <div class="container8__main">
+        <div class="card-container8">
+            <div class="left8">
+                <img src="images/image24.jpg" alt="traveller image">
+            </div>
+            <div class="right8">
+                <img src="images/trip advisor logo.png"> Sponsored by Wanderlab
+                <h1> Watch the Wanderer</h1>
+                <h4>Tripadvisor's award-winning travel series,now streaming on Amazon Prime Video</h4>
+                <button> Learn More </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- container 9 -->
+    <div class="container9">
+        <div class="container9__title">
+            <h1>Browse themed collection</h1>
+
+        </div>
+    </div>
+
+    <div class="container9__2">
+        <div class="card-container9__1">
+            <div class="card card-outdoors9">
+                <div class="card-content9__1">
+                    <span class="card-title9__1">Winter in Tokyo</span>
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="card-container9__2">
+            <div class="card card-food9">
+                <div class="card-content9__2">
+                    <span class="card-title9__2">Sample Copenhagen's "hygge" life</span>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card-container9__3">
+            <div class="card card-culture9">
+                <div class="card-content9__3">
+                    <span class="card-title9__3">Visit the Wizarding</span>
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="card-container9__4">
+            <div class="card card-water9">
+                <div class="card-content9__4">
+                    <span class="card-title9__4">Paris,the page-turner</span>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- footer -->
+    <div class="container10">
+        <div class="footer">
+            <div class="section1">
+                <p>About Tripadvsior</p>
+                <p>About us</p>
+                <p>Press</p>
+                <p>Resources and Policies</p>
+                <p>Careers</p>
+                <p>Trust & Safety</p>
+                <p>Contact Us</p>
+                <p>Tripadvisor Technology Blog</p>
+            </div>
+            <div class="section2">
+                <p>Explore</p>
+                <p>Write a Review</p>
+                <p>Add a Place</p>
+                <p>Join</p>
+                <p>Traveller's Choice</p>
+                <p>Help Center</p>
+                <p>Travel Stories</p>
+            </div>
+            <div class="section3">
+                <p>Do Business With Us</p>
+                <p>Owners & DMO/CVB</p>
+                <p>Business Advantage</p>
+                <p>Sponcered Placements</p>
+                <p>Advertise with Us</p>
+                <p>Access our Content API </p>
+                <p>Get The App</p>
+                <p>iPhone App</p>
+                <p>Android App</p>
+            </div>
+
+        </div>
+        <div class="section4">
+            <div class="section4__1">
+                <img src="images/trip advisor logo.png">
+            
+                      <p> ©2025 TripAdvisor LLC All rights reserved </p>
+            </div>
+        </div>
+        <div class="section5">
+          <u>Terms of Use</u>   <u>Privacy and Cookies Statement</u> <u>Cookies consent</u>  <u>Site map</u>  <u>how this site works</u> <br> 
+           <u>Contact Us</u>  <u>Accessibility Statement</u>
+        </div>
+
+
+    </div>
+
+
+
+
+</body>
+
+</html>
